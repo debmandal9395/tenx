@@ -1,48 +1,15 @@
 {
-  "name": "react-website",
-  "version": "0.1.0",
-  "private": true,
-  "dependencies": {
-    "@testing-library/jest-dom": "^5.12.0",
-    "@testing-library/react": "^11.2.6",
-    "@testing-library/user-event": "^12.8.3",
-    "@vercel/speed-insights": "^1.2.0",
-    "bcrypt": "^5.0.1",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1",
-    "react-router-dom": "^5.2.0",
-    "react-scripts": "^5.0.1",
-    "react-syntax-highlighter": "^15.4.4",
-    "save-dev": "*",
-    "web-vitals": "^1.1.2"
-  },
+  "name": "tenx",
+  "version": "1.0.0",
+  "description": "- [Introduction](#introduction)\r - [Features](#features)\r - [Installation](#installation)\r - [Usage](#usage)\r - [Technologies Used](#technologies-used)\r - [Contributing](#contributing)\r - [Contact](#contact)\r - [License](#license)\r - [Hacktoberfest](#hacktoberfest)\r - [Preview](#preview)",
+  "main": "app.js",
+  "type": "module",
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject",
-    "predeploy": "npm run build",
-    "deploy": "gh-pages -d build"
+    "start": "node app.js"
   },
-  "resolutions": {
-    "nth-check": "2.0.1"
-  },
-  "eslintConfig": {
-    "extends": [
-      "react-app",
-      "react-app/jest"
-    ]
-  },
-  "browserslist": {
-    "production": [
-      ">0.2%",
-      "not dead",
-      "not op_mini all"
-    ],
-    "development": [
-      "last 1 chrome version",
-      "last 1 firefox version",
-      "last 1 safari version"
-    ]
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
   }
 }
